@@ -16,20 +16,21 @@ A base set of parameters can be found on the PBRT ROP which covers most of the s
 |---|---|---|
 | Circle | disk | Texture coordinates will not match |
 | Sphere | sphere | |
-| Tube | cone or cylinder | if rad1 == rad2 a cylinder is used, else if rad1 == 0  a cone is used |
+| Tube | cone or cylinder | if rad1 == rad2 a cylinder is used, otherwise not supported |
 | Poly | trianglemesh | Polys with more than 3 points are tesselated |
 | PolySoup | trianglemesh | Polys with more than 3 points are tesselated |
-| Mesh | trianglemesh | Tesselated to Polys |
-| NURBSMesh | nurbs | |
-| NURBCurve | *not supported* | Support for this coming. |
+| Mesh | bilinearmesh | Only the quad configuation is supported |
+| NURBSMesh | nurbs | Tesselated to Polys |
+| NURBCurve | curve| Converted to BezierCurve during export |
 | BezierCurve | curve | Order and basis restrictions apply, no auto-conversion done |
 | BezierMesh | trianglemesh | Tesselated to Polys |
 | MetaBall | trianglemesh | Tesselated to Polys with lod set to 1, if other settings are required, pre-convert MetaBalls |
-| Volume | medium | A trianglemesh will be created which bounds the volume along with a heterogeneous medium |
-| Heightfield | heightfield | *technically Houdini uses Volumes for heightfields but these are auto-detected* |
+| Volume | uniformgrid medium | A trianglemesh will be created which bounds the volume along with a heterogeneous medium |
+| Heightfield | *not supported* | Recommend: Use a Heightfield Convert SOP to create polygons |
 | Tetrahedron | trianglemesh | Tesselated to Polys |
-| VDB | *not supported* | Recommend: Convert to Houdini Volumes |
+| VDB | nanovdb medium | VDBs are saved out (density and temperature fields only) and converted to NanoVDBs |
 | Packed Prims | *not supported* | |
+| Packed Disk Prim | ply | If your packed disk prim points to a ply file that will be used. |
 
 Overriding of Material parameters is supported through [Houdini's Material Overrides](http://www.sidefx.com/docs/houdini/shade/overrides.html#overriding-material-parameters-on-primitives). This can easily be done via a Material SOP.
 
