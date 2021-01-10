@@ -1,13 +1,13 @@
-There are a few different approaches to installing houdini-pbrt-v4 for Houdini.
+There are a few different approaches for installing houdini-pbrt-v4.
 
-Notes:
+### Notes:
 * The follow assumes a Linux like terminal, bash/tcsh/etc on Linux or Git Bash on Windows.
-* While I use houdini18.5 as an example you can substitute 18.0 as needed.
+* While I use houdini18.5 as an example you can substitute houdini18.0 as needed.
 * `$HOUDINI_USER_PREF_DIR` is where your user Houdini prefs live. On Linux this will probably be `$HOME/houdini18.5`, on Windows it will be something like `C:/Users/<username>/Documents/houdini18.5`
 
 
 # Method 1: houdini.env (Preferred Method)
-This method will use the your `houdini.env` to point to the houdini-pbrt-v4 install. The steps are
+This method will use the your `houdini.env` to point to the houdini-pbrt-v4 install.
 ### Step 1 - Select a location to clone the repo or extract a release.
 ```
 cd $HOME/Documents/git
@@ -19,9 +19,10 @@ git clone https://github.com/shadeops/houdini-pbrt-v4.git
 ```
 # Replace this path to where ever you cloned the houdini-pbrt-v4 repo to.
 H2PBRT = "$HOME/Documents/git/houdini-pbrt-v4"
-HOUDINI_PATH = "$H2PBRT:&"
+HOUDINI_PATH = "$H2PBRT;&"
 ```
   For details on the houdini.env please refer to Houdini's help on [Environment Variables](https://www.sidefx.com/docs/houdini/basics/config_env.html#setting-environment-variables)
+
 
 # Method 2: Advanced Install (required for multiple 3rd party renderers)
 If you are using multiple 3rd party renderers then you'll need do some extra steps. This is due to Houdini only allowing for a single entry point to the SOHO parameter interface. For each 3rd party renderer there will be a `houdini/soho/parameters/SOHOparameters` file. Only the first of `SOHOparameters` found in the $HOUDINI_PATH will be used, so care will need to be taken if more than one 3rd party renderer is used.
