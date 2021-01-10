@@ -3,7 +3,7 @@ There are a few different approaches to installing houdini-pbrt-v4 for Houdini.
 Notes:
 * The follow assumes a Linux like terminal, bash/tcsh/etc on Linux or Git Bash on Windows.
 * While I use houdini18.5 as an example you can substitute 18.0 as needed.
-* $HOUDINI_USER_PREF_DIR is where your user Houdini prefs live. On Linux this will probably be `$HOME/houdini18.5`, on Windows it will be `C:/Users/<username>/Documents/houdini18.5`
+* `$HOUDINI_USER_PREF_DIR` is where your user Houdini prefs live. On Linux this will probably be `$HOME/houdini18.5`, on Windows it will be something like `C:/Users/<username>/Documents/houdini18.5`
 
 
 # Method 1: houdini.env (Preferred Method)
