@@ -3,9 +3,11 @@ There are a few different approaches to installing houdini-pbrt-v4 for Houdini.
 Notes:
 * The follow assumes a Linux like terminal, bash/tcsh/etc on Linux or Git Bash on Windows.
 * While I use houdini18.5 as an example you can substitute 18.0 as needed.
+* $HOUDINI_USER_PREF_DIR is where your user Houdini prefs live. On Linux this will probably be `$HOME/houdini18.5`, on Windows it will be `C:/Users/<username>/Documents/houdini18.5`
+
 
 # Method 1: houdini.env (Preferred Method)
-This method will use the your houdini.env to point to the houdini-pbrt-v4 install. The steps are
+This method will use the your `houdini.env` to point to the houdini-pbrt-v4 install. The steps are
 1. Select a location to clone the repo or extract a release.
 ```
 cd $HOME/Documents/git
@@ -13,7 +15,7 @@ git clone https://github.com/shadeops/houdini-pbrt-v4.git
 # You'll now have a $HOME/Documents/git/houdini-pbrt-v4 directory
 ```
 2. Modify your houdini.env file
-  Edit your $HOME/houdini18.5/houdini.env (Linux) or $HOME/Documents/houdini18.5/houdini.env (Windows) and add the following -
+  Edit your `$HOUDINI_USER_PREF_DIR/houdini.env and add the following -
 ```
 # houdini-pbrt-v4
 # Replace this path to where ever you cloned the houdini-pbrt-v4 repo to.
