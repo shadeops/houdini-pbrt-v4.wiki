@@ -6,8 +6,6 @@ houdini-pbrt-v4 is a [pbrt-v4](https://github.com/mmp/pbrt-v4) scene exporter fo
 * pbrt-v4 _tested against master branch_
 
 # Installation
-The easiest way to install houdini-pbrt-v4 is to unzip (or git clone) into your $HOME/houdini18.0 directory.
-
 Please see [Installation](Installation) for more details.
 
 # Have an Issue or a Pull Request?
