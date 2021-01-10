@@ -58,7 +58,7 @@ PATH=$RMANTREE\bin;&
 ```
 
 # Method 3: Quick and Dirty Approach
-Go to your Houdini preference folder in your $HOME directory.
+Go to your Houdini preference folder in your $HOME directory and clone the repo directly in there.
 ```
 # Linux
 cd $HOME/houdini18.5
@@ -66,7 +66,7 @@ cd $HOME/houdini18.5
 cd $HOME/Documents/houdini18.5
 git clone https://github.com/shadeops/houdini-pbrt-v4.git .
 ```
-This will create a git repo in your Houdini configuration directory. This is **very messy** and not recommended but is the easiest way to get going.
+This is **very messy** and not recommended but is an easy way to get going without any configuration.
 
 
 ## Further Information
