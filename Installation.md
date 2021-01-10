@@ -63,10 +63,10 @@ Go to your Houdini preference folder in your $HOME directory.
 # Linux
 cd $HOME/houdini18.5
 # Windows
-# cd $HOME/Documents/
+cd $HOME/Documents/houdini18.5
 git clone https://github.com/shadeops/houdini-pbrt-v4.git .
 ```
-This will create a git repo in your Houdini configuration directory. This is messy and not recommended but is the easiest way to get going.
+This will create a git repo in your Houdini configuration directory. This is **very messy** and not recommended but is the easiest way to get going.
 
 
 ## Further Information
