@@ -59,4 +59,15 @@ It is recommended that if you are full point "instancing" a lot of large geometr
 
 # The Helpers
 ## Mediums
+### NanoVDBs
+While Houdini supports OpenVDB as of Houdini 19.0 there is not a way to directly export NanoVDBs. The user will have to provide their own conversion tool. Luckily the OpenVDB distribution ships with a utility called nanovdb_convert. To build this you can do something along the lines of
+```
+git clone https://github.com/AcademySoftwareFoundation/openvdb.git
+cd openvdb
+git checkout v9.0.0
+mkdir build
+cmake -DCMAKE_INSTALL_PREFIX=/opt/openvdb/openvdb-9.0.0 -DBLOSC_ROOT=/opt/blosc/blosc-v1.5.0 -DOPENVDB_BUILD_NANOVDB=ON -DNANOVDB_USE_OPENVDB=ON -DOPENVDB_BUILD_BINARIES=ON ..
+make install
+```
+Then add `/opt/openvdb/openvdb-9.0.0/bin` to your $PATH. With nanovdb_convert available you'll be able to export OpenVDB volumes from Houdini.
 ## Spectrum
